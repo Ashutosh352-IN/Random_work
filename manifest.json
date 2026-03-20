@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Binance Square Subtitle Capture",
+  "version": "0.1.0",
+  "description": "Capture English subtitles and debug WebSocket traffic from Binance Square live streams.",
+  "permissions": [
+    "storage",
+    "sidePanel",
+    "downloads",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://*.binance.com/*",
+    "https://*.agora.io/*",
+    "wss://*.agora.io/*",
+    "wss://*.binance.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.binance.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "side_panel": {
+    "default_path": "sidebar.html"
+  },
+  "action": {
+    "default_title": "Binance Square Subtitle Capture"
+  }
+}

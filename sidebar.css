@@ -1,0 +1,106 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, sans-serif;
+  background: #0b1020;
+  color: #e5ecff;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  background: linear-gradient(180deg, #0b1020 0%, #151b31 100%);
+}
+
+header h1,
+h2,
+p {
+  margin: 0;
+}
+
+header p {
+  margin-top: 4px;
+  color: #9fb0dd;
+  font-size: 12px;
+}
+
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.card,
+.list li {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.card .label,
+.meta {
+  color: #9fb0dd;
+  font-size: 11px;
+}
+
+.card .value {
+  margin-top: 4px;
+  font-size: 13px;
+  word-break: break-word;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+button {
+  flex: 1;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+  background: #f0b90b;
+  color: #111827;
+  font-weight: 700;
+}
+
+button.secondary {
+  background: rgba(255, 255, 255, 0.12);
+  color: #e5ecff;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 18px 0 10px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.list .text {
+  margin-top: 6px;
+  font-size: 13px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.list.small .text {
+  font-size: 11px;
+  color: #c7d2fe;
+}
+
+pre {
+  margin: 6px 0 0;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+}

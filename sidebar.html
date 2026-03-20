@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subtitle Capture</title>
+    <link rel="stylesheet" href="sidebar.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Subtitle Capture</h1>
+      <p>Binance Square live subtitle + WebSocket debug panel</p>
+    </header>
+
+    <section class="status-grid" id="status"></section>
+
+    <section class="actions">
+      <button id="downloadBtn">Download TXT</button>
+      <button id="copyBtn">Copy</button>
+      <button id="clearBtn" class="secondary">Clear</button>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>Subtitles</h2>
+        <span id="subtitleCount">0</span>
+      </div>
+      <ul id="subtitleList" class="list"></ul>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>Recent Events</h2>
+        <span id="eventCount">0</span>
+      </div>
+      <ul id="eventList" class="list small"></ul>
+    </section>
+
+    <template id="subtitleTemplate">
+      <li>
+        <div class="meta"></div>
+        <div class="text"></div>
+      </li>
+    </template>
+
+    <template id="eventTemplate">
+      <li>
+        <div class="meta"></div>
+        <pre class="text"></pre>
+      </li>
+    </template>
+
+    <script src="sidebar.js" type="module"></script>
+  </body>
+</html>
